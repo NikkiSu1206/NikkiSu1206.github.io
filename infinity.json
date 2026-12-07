@@ -1,5 +1,65 @@
 [
   {
+    "server": "国际服",
+    "code": "INFINITYNIKKI3.0FULLSPEED",
+    "reward": "钻石 × 100 + 噗灵 × 20000 + 纯真丝线 × 50",
+    "expireDate": "2026-12-07T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "INFINITYNIKKI3.0LIGHT&DARK",
+    "reward": "钻石 × 100 + 噗灵 × 30000 + 闪亮泡泡 × 50",
+    "expireDate": "2026-12-07T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "INFINITYNIKKI3.0THISISART",
+    "reward": "钻石 × 100 + 闪亮泡泡 × 100 + 纯真丝线 × 100",
+    "expireDate": "2026-12-07T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "TWOYEARSONANEWSTART",
+    "reward": "启示水晶 × 10",
+    "expireDate": "2026-12-07T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "BELLSRINGFORNIKKISBDAY",
+    "reward": "钻石 × 500 + 活力结晶 × 2 + 噗灵 × 12600",
+    "expireDate": "2026-12-31T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "ABIRTHDAYSONGFORNIKKI",
+    "reward": "钻石 × 126",
+    "expireDate": "2026-12-31T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "BIRTHDAYCAKEFORNIKKI",
+    "reward": "钻石 × 126",
+    "expireDate": "2026-12-31T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "BIRTHDAYWISHESFORNIKKI",
+    "reward": "钻石 × 126",
+    "expireDate": "2026-12-31T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "ONEANDONLYNIKKI",
+    "reward": "钻石 × 100",
+    "expireDate": "2026-12-31T23:59:59+08:00"
+  },
+  {
+    "server": "国际服",
+    "code": "EYESONTHEGOLDENFEAST",
+    "reward": "饰品·帽子·浓情食光",
+    "expireDate": "2027-08-09T23:59:59+08:00"
+  },
+  {
     "server": "国服",
     "code": "无限暖暖3.0马力全开",
     "reward": "钻石 × 100 + 纯真丝线 × 50 + 噗灵 × 20000",
