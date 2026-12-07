@@ -1,14 +1,14 @@
 [
-    { 
-        "server": "", 
-        "code": "", 
-        "reward": "", 
-        "expireDate": "" 
-    },
-    { 
-        "server": "", 
-        "code": "", 
-        "reward": "", 
-        "expireDate": "" 
-    }
+  {
+    "server": "国服",
+    "code": "1127来看暖暖生日PV",
+    "reward": "钻石 × 200",
+    "expireDate": "2026-12-06T23:59:59+08:00"
+  },
+  {
+    "server": "国服",
+    "code": "与你共度暖暖冬天",
+    "reward": "钻石 × 200 + 幻阁券 × 20",
+    "expireDate": "2026-12-31T23:59:59+08:00"
+  }
 ]
