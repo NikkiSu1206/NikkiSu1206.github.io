@@ -1,10 +1,10 @@
 'use strict';
-const games = {miracle:['国服','台服'],shining:['国服','台服'],infinity:['国服','国际服']};
+const games = {miracle:['国服','台服'],world:['国服'],shining:['国服','台服'],infinity:['国服','国际服']};
 const tabs = [...document.querySelectorAll('[data-game]')];
 const panel = document.getElementById('game-panel');
 const servers = document.getElementById('servers');
 const gameTabs = document.querySelector('.game-tabs');
-const miracleEmptyNote = document.getElementById('miracle-empty-note');
+const foldableGames = ['miracle', 'world'];
 const gameData = {};
 let currentGame = 'miracle';
 let requestId = 0;
@@ -47,12 +47,13 @@ async function getGameData(game) {
   return data;
 }
 function updateGameAvailability() {
-  const hideMiracle = Array.isArray(gameData.miracle) && !hasVisibleCodeForGame('miracle', gameData.miracle);
-  const miracleTab = tabs.find(tab => tab.dataset.game === 'miracle');
-  miracleTab.hidden = hideMiracle;
-  miracleEmptyNote.hidden = !hideMiracle;
-  gameTabs.classList.toggle('is-reduced', hideMiracle);
-  if (hideMiracle && currentGame === 'miracle') currentGame = 'shining';
+  for (const game of foldableGames) {
+    const hidden = Array.isArray(gameData[game]) && !hasVisibleCodeForGame(game, gameData[game]);
+    tabs.find(tab => tab.dataset.game === game).hidden = hidden;
+    document.getElementById(`${game}-empty-note`).hidden = !hidden;
+    if (hidden && currentGame === game) currentGame = 'shining';
+  }
+  gameTabs.style.setProperty('--visible-games', tabs.filter(tab => !tab.hidden).length);
 }
 function element(tag, className, content) {
   const node = document.createElement(tag);
